@@ -2,7 +2,7 @@
 
 Source repository for my mechanical, electrical, and robotics engineering portfolio hosted via GitHub Pages.
 
-**Live Site:** [https://your-username.github.io](https://your-username.github.io)
+**Live Site:** [https://jmchrisler-tech.github.io/projects/](https://jmchrisler-tech.github.io/projects/)
 
 ## Featured Case Studies
 * **Transformable Wheeled Reconnaissance Robots (M.S. Thesis):** Multi-material compliant Hoberman-inspired whegs (HAW), pneumatically actuated whegs (PAW), compliant tensegrity spine, and 3-node ESP-NOW control/telemetry architecture.
