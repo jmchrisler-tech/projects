@@ -40,15 +40,15 @@ I design, model, and empirically validate electromechanical systems—bridging f
 
 ---
 
-### 3. Custom Numerical Solvers: 2D Transient FVM, 1D Acoustics & Banded Linear Algebra
+### 3. Custom Numerical Solvers: 2D Transient FVM, 1D Acoustics & Multigrid Methods
 *Computational Mechanics & PDE Modeling (Python)*
 
 ![2D Transient Heat Diffusion FVM Contours](assets/images/fvm-heat-diffusion.png)
 *Placeholder: 5-panel transient temperature contour strip (0–3600 s) from the 2D Finite Volume heat diffusion solver.*
 
-* **Overview:** Built standalone scientific computing solvers from scratch in Python without relying on black-box PDE or linear algebra wrappers—contrasting real- vs. imaginary-eigenvalue stability across heat transfer, wave propagation, and sparse matrix methods.
-* **Key Systems:** 2D transient heat diffusion FVM solver (500 control volumes, adjacency-matrix boundary dispatcher), 1D burst-pipe acoustic wave Method-of-Lines solver (RK1/RK2/RK4 spectral stability verification), and specialized pentadiagonal banded LU & SOR solvers.
-* **Core Tools:** Python (NumPy, SciPy, Matplotlib), Finite Volume Method (FVM), Finite Difference Method (FDM), Numerical Linear Algebra.
+* **Overview:** Built standalone scientific computing solvers from scratch in Python without relying on black-box PDE or linear algebra wrappers—contrasting real- vs. imaginary-eigenvalue stability across heat transfer, wave propagation, and multi-scale linear solvers.
+* **Key Systems:** 2D transient heat diffusion FVM solver (500 control volumes, adjacency-matrix boundary dispatcher), 1D burst-pipe acoustic wave Method-of-Lines solver (RK1/RK2/RK4 spectral stability verification), and recursive Multigrid V-Cycle vs. Direct LU and Gauss-Seidel benchmarks.
+* **Core Tools:** Python (NumPy, SciPy, Matplotlib), Finite Volume Method (FVM), Finite Difference Method (FDM), Multigrid & Numerical Linear Algebra.
 
 👉 **[Read the Full Case Study (Discretization, Stability & Solver Benchmarks)](projects/numerical-solvers.md)**
 
