@@ -53,12 +53,12 @@ To test deployment torque, power draw, and obstacle traversal under untethered o
 <!-- Replace YOUR_VIDEO_ID with the ID from an unlisted YouTube upload of your robot demo -->
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 1.5rem;">
   <iframe
-    src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+    src="https://www.youtube.com/watch?v=NGu8jJHB97M"
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
     allowfullscreen>
   </iframe>
 </div>
-*Placeholder: Embed an unlisted YouTube video (30–60 seconds) showing wheg deployment, step climbing, and spine articulation.*
+
 
 ### Key Takeaways & Engineering Trade-offs
 * **Print-in-Place Compliance:** Co-printing PETG links with soft TPU flexures eliminated fastener mass and joint slop, though stiffness sensitivity to joint thickness required systematic force-gauge bench characterization.
