@@ -120,6 +120,5 @@ Systematic sweeps across recursion depth, smoother iterations, and stopping tole
 * **Eigenvalue Location Dictates Integrator Choice:** Parabolic diffusion places eigenvalues on the negative real axis—making simple Forward Euler stable up to $$43.17\text{ s}$$—whereas undamped hyperbolic waves place eigenvalues strictly on the imaginary axis, breaking RK1/RK2 at every positive timestep and requiring RK4 or implicit integration.
 * **Multi-Scale Error Elimination Beats Brute Force:** Pairing cheap high-frequency smoothing (Gauss-Seidel) with recursive coarse-grid direct solves (Multigrid V-Cycles) outperforms direct dense LU at $$N = 1{,}000$$—provided convergence criteria are scaled relative to $$\|\mathbf{F}\|_2$$ rather than hardcoded to arbitrary absolute tolerances.
 
-*Source code available upon request for technical review.*
 
 [← Back to Portfolio](../index.md)
