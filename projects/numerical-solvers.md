@@ -41,7 +41,7 @@ $$T_p^{n+1} = T_p^n + \frac{\Delta t}{\rho c_p \Delta x \Delta y}(q_E + q_N + q_
 ### Parabolic Stability Analysis (Real Eigenvalues)
 Because pure heat diffusion produces strictly **negative-real eigenvalues**, stability is governed by the negative real-axis extent of each integrator's stability region. With water thermal diffusivity $$\alpha = \frac{k}{\rho c_p} = 1.448 \times 10^{-7}\text{ m}^2/\text{s}$$:
 
-| Time-Integration Scheme | Real-Axis Limit $$|\lambda_{\max}|\Delta t$$ | Max Stable $$\Delta t$$ ($$\Delta x = \Delta y = 0.005\text{ m}$$) | Formula |
+| Time-Integration Scheme | Real-Axis Limit $$\lvert\lambda_{\max}\rvert\Delta t$$ | Max Stable $$\Delta t$$ ($$\Delta x = \Delta y = 0.005\text{ m}$$) | Formula |
 | :--- | :---: | :---: | :--- |
 | **Forward Euler (RK1)** | $$2.0$$ | $$43.17\text{ s}$$ | $$\Delta t_{\text{FE}} \le \frac{1}{2\alpha(\Delta x^{-2} + \Delta y^{-2})}$$ |
 | **Classical RK4** | $$2.785$$ | $$60.10\text{ s}$$ | $$\Delta t_{\text{RK4}} = \frac{2.785}{2}\Delta t_{\text{FE}}$$ |
@@ -97,7 +97,7 @@ Steady-state elliptic PDEs—modeled here as 1D steady conduction along a $$L = 
 
 ### Baseline Benchmark ($$N_x = 1{,}000$$)
 
-| Solver Method | Solve Time (s) | Final Residual $$\|\mathbf{F} - K\mathbf{T}\|_2$$ | Outcome |
+| Solver Method | Solve Time (s) | Final Residual $$\lVert\mathbf{F} - K\mathbf{T}\rVert_2$$ | Outcome |
 | :--- | :---: | :---: | :--- |
 | **Direct LU Decomposition** | $$1.40$$ | Exact (machine precision) | Converged baseline |
 | **Gauss-Seidel** (1,000 iter cap) | $$2.48$$ | $$3.81 \times 10^{7}$$ | Failed — stalled on low-frequency modes |
