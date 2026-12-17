@@ -27,7 +27,6 @@ Standard wheeled reconnaissance robots are fast and energy-efficient on flat gro
 * Characterized transverse load-displacement stiffness across **8-, 12-, and 16-link-pair** compliant whegs and **1.5 mm, 2.0 mm, and 2.5 mm** flexure joint thicknesses, alongside experimental actuation current-draw sweeps across **16-, 24-, and 32-joint** wheel configurations.
 
 ![CAD Exploded View & Linkage Optimization](/assets/images/haw-cad-and-plot.png)
-*Placeholder: Side-by-side image of the HAW CAD assembly (retracted vs. deployed) and your Complexity vs. Expansion / stiffness characterization plots.*
 
 ### C. Compliant Tensegrity Spine (4-Wheeled Platform)
 * Replaced a rigid chassis frame with an icosahedron-inspired compliant tensegrity spine printed in NinjaFlex 85A TPU tuned below the wheel shell stiffness.
@@ -44,7 +43,6 @@ To test deployment torque, power draw, and obstacle traversal under untethered o
 * **Telemetry & Power Benchmarking:** STEMMA QT I2C bus logging chassis attitude via a 9-DOF IMU (LSM6DSOX + LIS3MDL) and real-time current/power draw via an INA228 DC monitor for Cost of Transport (CoT) evaluation.
 
 ![Embedded Wiring Schematic & Hardware](/assets/images/embedded-stack.png)
-*Placeholder: Clean block diagram or labeled photo of the ESP32 nodes, servo bus expansion board, and sensor layout.*
 
 ---
 
