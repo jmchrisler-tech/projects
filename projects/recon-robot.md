@@ -33,7 +33,7 @@ Standard wheeled reconnaissance robots are fast and energy-efficient on flat gro
 ![CAD Exploded View & Linkage Optimization](../assets/images/haw-cad-and-plot.png)
 
 ### C. Compliant Tensegrity Spine (4-Wheeled Platform)
-- Replaced a rigid chassis frame with an icosahedron-inspired compliant tensegrity spine printed in NinjaFlex 85A TPU tuned below the wheel shell stiffness.
+- Replaced a rigid chassis frame with an icosahedron-inspired compliant tensegrity spine printed in NinjaFlex 85A TPU tensioned by carbon fiber rods.
 - Enabled passive chassis pitch and roll compliance over uneven terrain and oblique ramps without adding extra active degrees of freedom.
 
 ---
