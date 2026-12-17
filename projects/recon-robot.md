@@ -4,7 +4,6 @@
 **M.S. Mechanical Engineering Thesis · Colorado State University**
 
 ![Robot System Overview CAD Render](/assets/images/recon-cad-overview.png)
-*Placeholder: Annotated CAD render or side-by-side photo of the 2-wheeled and 4-wheeled platforms.*
 
 ---
 
