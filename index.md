@@ -17,7 +17,7 @@ I design, model, and empirically validate electromechanical systems—bridging f
 * **Key Systems:** Pneumatically Actuated Whegs (PAW), Hoberman-Inspired Collapsible Whegs (HAW), an icosahedron-based compliant tensegrity spine, and a wireless 3-node ESP-NOW control architecture.
 * **Core Tools:** Multi-material 3D printing (Prusa XL: PETG + NinjaFlex/85A/95A TPU), ESP32-S3/C3, Feetech serial bus servos, Python, MATLAB.
 
-👉 **[Read the Full Case Study (CAD, Kinematics & Test Data)](/projects/recon-robot)**
+👉 **[Read the Full Case Study (CAD, Kinematics & Test Data)](/projects/recon-robot.md)**
 
 ---
 
@@ -30,7 +30,7 @@ I design, model, and empirically validate electromechanical systems—bridging f
 * **Key Systems:** 21-state Extended Kalman Filter (position, velocity, attitude + 12 IMU/GPS bias states), Lyapunov-inspired `tanh` guidance law, cascaded attitude PID with target-switch anti-windup, snap-continuous quintic trajectory generation, and X-frame motor mixing.
 * **Core Tools:** MATLAB, Simulink (fixed-step `ode4`, multi-rate sensor modeling, `#codegen` MATLAB Function blocks), Python (NumPy, SciPy, Matplotlib).
 
-👉 **[Read the Full Case Study (EKF Architecture, Flatness Math & Benchmark Plots)](/projects/quadcopter-gnc)**
+👉 **[Read the Full Case Study (EKF Architecture, Flatness Math & Benchmark Plots)](/projects/quadcopter-gnc.md)**
 
 ---
 
@@ -43,7 +43,7 @@ I design, model, and empirically validate electromechanical systems—bridging f
 * **Key Systems:** 2D transient heat diffusion FEM solver (4-node isoparametric quads with convective boundaries), 1D burst-pipe acoustic wave propagator (explicit, implicit, and RK4 benchmarks), and specialized pentadiagonal banded LU & Successive Over-Relaxation (SOR) solvers.
 * **Core Tools:** Python (NumPy, SciPy, Matplotlib), Finite Element Method (FEM), Finite Difference Method (FDM), Numerical Linear Algebra.
 
-👉 **[Read the Full Case Study (Discretization, Stability & Solver Benchmarks)](/projects/numerical-solvers)**
+👉 **[Read the Full Case Study (Discretization, Stability & Solver Benchmarks)](/projects/numerical-solvers.md)**
 
 ---
 
