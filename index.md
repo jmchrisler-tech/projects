@@ -6,7 +6,7 @@ layout: default
 
 I design, model, and empirically validate electromechanical systems—bridging first-principles mechanics, multi-material additive manufacturing, embedded controls, and numerical simulation.
 
-**[Download Resume (PDF)](assets/Josh_Chrisler_Resume.pdf)** · **[LinkedIn](https://linkedin.com/in/your-profile)** · **[GitHub](https://github.com/your-username)** · **[Email](mailto:your.email@domain.com)**
+**[Download Resume (PDF)](assets/Josh_Chrisler_Resume.pdf)** · **[LinkedIn](www.linkedin.com/in/josh-chrisler-3a025b9a)** · **[Email](mailto:jmchrisler@gmail.com)**
 
 ---
 
@@ -30,7 +30,6 @@ I design, model, and empirically validate electromechanical systems—bridging f
 *Guidance, Navigation & Control (MATLAB/Simulink) · Computational Dynamics (Python)*
 
 ![Quadcopter 3D Multi-Target Interception Trajectory](assets/images/quadcopter-gnc-hero.png)
-*Placeholder: 3D NED interception plot from your 21-state EKF Simulink benchmark (Plot 5.1b or 5.2b).*
 
 * **Overview:** Designed, modeled, and validated two complementary 6-DOF quadcopter control architectures—a **multi-rate MATLAB/Simulink GNC stack** for intercepting moving 3D targets under noisy/biased sensors, and a **from-scratch Python differential flatness & RK4 framework** quantifying rotor saturation limits.
 * **Key Systems:** 21-state Extended Kalman Filter (position, velocity, attitude + 12 IMU/GPS bias states), Lyapunov-inspired `tanh` guidance law, cascaded attitude PID with target-switch anti-windup, snap-continuous quintic trajectory generation, and X-frame motor mixing.
@@ -44,7 +43,6 @@ I design, model, and empirically validate electromechanical systems—bridging f
 *Computational Mechanics & PDE Modeling (Python)*
 
 ![2D Transient Heat Diffusion FVM Contours](assets/images/fvm-heat-diffusion.png)
-*Placeholder: 5-panel transient temperature contour strip (0–3600 s) from the 2D Finite Volume heat diffusion solver.*
 
 * **Overview:** Built standalone scientific computing solvers from scratch in Python without relying on black-box PDE or linear algebra wrappers—contrasting real- vs. imaginary-eigenvalue stability across heat transfer, wave propagation, and multi-scale linear solvers.
 * **Key Systems:** 2D transient heat diffusion FVM solver (500 control volumes, adjacency-matrix boundary dispatcher), 1D burst-pipe acoustic wave Method-of-Lines solver (RK1/RK2/RK4 spectral stability verification), and recursive Multigrid V-Cycle vs. Direct LU and Gauss-Seidel benchmarks.
