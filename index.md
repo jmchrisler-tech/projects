@@ -7,7 +7,6 @@ layout: default
 I design, model, and empirically validate electromechanical systems—bridging first-principles mechanics, multi-material additive manufacturing, embedded controls, and numerical simulation.
 
 [**Download Resume (PDF)**](assets/Josh_Chrisler_Resume.pdf){:target="_blank" rel="noopener noreferrer"} · [**LinkedIn**](https://www.linkedin.com/in/josh-chrisler-3a025b9a){:target="_blank" rel="noopener noreferrer"} · **[Email](mailto:jmchrisler@gmail.com)**
----
 
 ## Featured Projects
 
