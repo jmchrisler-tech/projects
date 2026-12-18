@@ -19,6 +19,7 @@ This case study pairs two complementary 6-DOF quadcopter flight-control architec
 Navigate a 1.5 kg 6-DOF quadcopter starting from rest in a North-East-Down (NED) frame to sequentially intercept four moving 3D targets (each following a constant-velocity vector) within a 10 m capture radius and a 1,000 s mission ceiling.
 
 ![Simulink Top-Level Closed-Loop Architecture](../assets/images/simulink-gnc-diagram.png)
+*Figure 1: Top-level multi-rate Simulink closed-loop architecture pairing the 100 Hz 6-DOF rigid-body plant with configurable IMU/GPS bias and noise injection, 5 Hz GPS rate transitions, the 21-state EKF/Lyapunov-PID controller block, and workspace telemetry loggers.*
 
 To mirror real flight-controller constraints, the Simulink testbed enforces **multi-rate sensor timing and corruption**:
 - **Plant & Integration:** 12-state nonlinear rigid-body dynamics ($$m = 1.5\text{ kg}$$, $$I = \operatorname{diag}(0.02, 0.02, 0.04)\text{ kg}\cdot\text{m}^2$$) including gyroscopic Coriolis coupling ($$\boldsymbol{\omega} \times I\boldsymbol{\omega}$$) and ZYX Euler kinematics, stepped at **100 Hz** (`dt = 0.01 s`, fixed-step `ode4`).
@@ -66,8 +67,10 @@ Moving from idealized states to noisy, biased sensors exposed several real-world
 - **Rejected Fix (Rate Limiting):** Tested command rate limiting on desired roll/pitch angles, which introduced phase lag and worsened oscillations; rolled back based on logged trajectory data.
 
 ![Default Targets 3D Interception: Ideal vs. Biased Sensors](../assets/images/gnc-default-targets-comparison.png)
+*Figure 2: 3D NED interception trajectories for the default four-target set—ideal sensors (left, final catch at 135.0 s) versus full IMU/GPS bias and noise injection (right, catches at 42.3 s, 62.8 s, 119.5 s, and 154.9 s).*
 
 ![Randomized Targets 3D Interception Benchmark](../assets/images/gnc-randomized-targets.png)
+*Figure 3: 3D NED interception trajectory under full sensor bias and noise for a randomized moving-target set, showing sequential 10 m captures of all four targets at 55.9 s, 100.4 s, 223.6 s, and 295.0 s.*
 
 **Monte Carlo Robustness:** Validated across **12 randomized 4-target scenarios** with randomized initial positions and 3D velocities. Compared to the 9-state EKF, the 21-state bias-estimating EKF maintained stable tracking across all trials at a modest overhead of only ~30–40 seconds of total simulation runtime.
 
@@ -114,10 +117,10 @@ Sweeping the total mission duration across **30 s, 45 s, and 60 s** exposed the 
 | **60 s** | Indistinguishable | **High-fidelity tracking** across all 12 states | Rotor speeds remain strictly within $$[\omega_{\min}, \omega_{\max}]$$ through simultaneous diagonal translation and $$90^\circ$$ yaw |
 
 ![30-Second Trajectory: Actuator Saturation Divergence](../assets/images/quadcopter-flatness-30s.png)
-*Figure 1 (30 s trial): The Ideal Differential RK4 model overlaps the Flattened reference, confirming mathematical equivalence, while physical rotor saturation drives the Constrained model unstable.*
+*Figure 4: (30 s trial): The Ideal Differential RK4 model overlaps the Flattened reference, confirming mathematical equivalence, while physical rotor saturation drives the Constrained model unstable.*
 
 ![60-Second Trajectory: Converged Constrained Tracking](../assets/images/quadcopter-flatness-60s.png)
-*Figure 2 (60 s trial): Extending execution time keeps all four rotors within linear operating bounds, enabling the constrained 12-state nonlinear plant to track the flattened reference smoothly.*
+*Figure 5: (60 s trial): Extending execution time keeps all four rotors within linear operating bounds, enabling the constrained 12-state nonlinear plant to track the flattened reference smoothly.*
 
 ---
 
