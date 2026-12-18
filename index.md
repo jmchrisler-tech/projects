@@ -14,7 +14,6 @@ I design, model, and empirically validate electromechanical systems—bridging f
 *Colorado State University — Adaptive Robotics Lab*
 
 ![4-Wheeled HAW Robot Hero Demo](assets/images/recon-robot-hero.gif)
-*Placeholder: 5–10 second looping GIF of the 4-wheeled robot deploying its collapsible whegs and climbing an obstacle.*
 
 * **Overview:** Designed, modeled, fabricated, and tested wheeled reconnaissance platforms capable of switching between smooth rolling and obstacle-climbing modes using deployable whegs and an articulated compliant chassis.
 * **Key Systems:** Pneumatically Actuated Whegs (PAW), Hoberman-Inspired Collapsible Whegs (HAW), an icosahedron-based compliant tensegrity spine, and a wireless 3-node ESP-NOW control architecture.
