@@ -15,7 +15,6 @@ This case study pairs two complementary 6-DOF quadcopter flight-control architec
 Navigate a 1.5 kg 6-DOF quadcopter starting from rest in a North-East-Down (NED) frame to sequentially intercept four moving 3D targets (each following a constant-velocity vector) within a 10 m capture radius and a 1,000 s mission ceiling.
 
 ![Simulink Top-Level Closed-Loop Architecture](/assets/images/simulink-gnc-diagram.png)
-*Placeholder: Screenshot of your top-level Simulink model showing the `Quadcopter6DOF_v2` plant, multi-rate IMU/GPS bias & noise injection blocks, `QC_Controller`, and `To Workspace` loggers.*
 
 To mirror real flight-controller constraints, the Simulink testbed enforces **multi-rate sensor timing and corruption**:
 * **Plant & Integration:** 12-state nonlinear rigid-body dynamics ($$m = 1.5\text{ kg}$$, $$I = \operatorname{diag}(0.02, 0.02, 0.04)\text{ kg}\cdot\text{m}^2$$) including gyroscopic Coriolis coupling ($$\boldsymbol{\omega} \times I\boldsymbol{\omega}$$) and ZYX Euler kinematics, stepped at **100 Hz** (`dt = 0.01 s`, fixed-step `ode4`).
@@ -63,10 +62,8 @@ Moving from idealized states to noisy, biased sensors exposed several real-world
 * **Rejected Fix (Rate Limiting):** Tested command rate limiting on desired roll/pitch angles, which introduced phase lag and worsened oscillations; rolled back based on logged trajectory data.
 
 ![Default Targets 3D Interception: Ideal vs. Biased Sensors](/assets/images/gnc-default-targets-comparison.png)
-*Placeholder: Side-by-side of Plot 5.1a (no bias/noise) and Plot 5.1b (bias + noise included). Default targets intercepted at 42.3 s, 62.8 s, 119.5 s, and 154.9 s under full bias/noise.*
 
 ![Randomized Targets 3D Interception Benchmark](/assets/images/gnc-randomized-targets.png)
-*Placeholder: Plot 5.2b showing sequential interception of four randomized moving targets (55.9 s, 100.4 s, 223.6 s, and 295.0 s).*
 
 **Monte Carlo Robustness:** Validated across **12 randomized 4-target scenarios** with randomized initial positions and 3D velocities. Compared to the 9-state EKF, the 21-state bias-estimating EKF maintained stable tracking across all trials at a modest overhead of only ~30–40 seconds of total simulation runtime.
 
